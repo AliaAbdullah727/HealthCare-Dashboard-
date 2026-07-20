@@ -1,4 +1,4 @@
-#🏥 Healthcare Billing Analytics Dashboard
+##🏥 Healthcare Billing Analytics Dashboard
 
 📌 Overview
 
@@ -185,13 +185,6 @@ Percentage Stacked Bar Chart
 Interactive Filters
 
 Custom Formatting
-
-
-📸 Dashboard Preview
-
-> (Insert the dashboard screenshot here)
-
-
 
 
 🚀 Future Improvements

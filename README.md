@@ -1,4 +1,4 @@
-🏥 #Healthcare Billing Analytics Dashboard
+Healthcare Billing Analytics Dashboard
 
 📌 Overview
 

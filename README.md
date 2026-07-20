@@ -219,9 +219,4 @@ Alia Abdullah Al-Qadri
 
 Aspiring Data Analyst | Medical Student | AI & Data Enthusiast
 
-LinkedIn:
-
-GitHub:
-
-
 ⭐ If you found this project useful, consider giving it a star on GitHub!
